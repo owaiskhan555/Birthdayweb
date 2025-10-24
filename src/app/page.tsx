@@ -25,7 +25,7 @@ export default function Home() {
           <h1 className="text-4xl md:text-5xl font-bold text-rose-900">Happy Birthday</h1>
           <Heart className="w-6 h-6 text-rose-500 fill-rose-500" />
         </div>
-        <p className="text-rose-700 text-lg">To My Beautiful Girlfriend</p>
+        <p className="text-rose-700 text-lg">To MY BADRANGI CUTIEEE💗</p>
       </header>
 
       {/* Main Content */}

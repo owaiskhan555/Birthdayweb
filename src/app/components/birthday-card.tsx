@@ -9,7 +9,7 @@ export default function BirthdayCard() {
   return (
     <div className="flex justify-center">
       <div
-        className="w-full max-w-md h-80 cursor-pointer perspective"
+        className="w-full max-w-md h-96 cursor-pointer perspective"
         onClick={() => setIsFlipped(!isFlipped)}
         style={{
           transformStyle: "preserve-3d",
@@ -41,8 +41,7 @@ export default function BirthdayCard() {
           <div className="space-y-4">
             <p className="text-rose-900 text-xl font-semibold">On your special day, I want you to know...</p>
             <p className="text-rose-800 text-base leading-relaxed">
-              You make every day brighter with your smile, your laugh, and your incredible spirit. Thank you for being
-              the most amazing person in my life.
+              Every day feels brighter because of your smile — it’s like sunshine that warms my soul. You’re not just my everything, you’re my reason to smile, to hope, and to dream. My mood, my peace, my happiness — they all begin and end with you. Every second I’ve spent with you is a memory I cherish deeply, and every moment without you feels incomplete. You are the most beautiful and amazing person in my life, and I’ll never stop loving you no matter what the satuation is. 💗😘
             </p>
             <p className="text-rose-900 font-bold text-lg mt-6">Happy Birthday! 🎉💕</p>
           </div>

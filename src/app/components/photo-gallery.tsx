@@ -8,36 +8,43 @@ const photos = [
     id: 1,
     title: "missing those days",
     description: "Our favorite times",
-    image: "/photos/first.jpg",
+    image: "https://da5vjoh1n6agfm3u.public.blob.vercel-storage.com/first.JPG",
   },
   {
     id: 2,
     title: "memories",
     description: "I will never forget this memories",
-    image: "/photos/second.jpg",
+    image: "https://da5vjoh1n6agfm3u.public.blob.vercel-storage.com/second.jpg",
   },
   {
     id: 3,
     title: "cutieee💗",
     description: "I love You meri jaan meri cutieee my everything💗😘",
-    image: "/photos/third.jpg",
+    image: "https://da5vjoh1n6agfm3u.public.blob.vercel-storage.com/third.jpg",
   },
   {
     id: 4,
     title: "no words",
-    description: "no words to define this moments🤧",
-    image: "/photos/fourth.jpg",
+    description: "no words to define this moments",
+    image: "https://da5vjoh1n6agfm3u.public.blob.vercel-storage.com/fourth.jpg",
   },
   {
     id: 5,
     title: "Laughs & Love",
     description: "Our favorite times",
-    image: "/photos/fifth.jpg",
+    image: "https://da5vjoh1n6agfm3u.public.blob.vercel-storage.com/fifth.jpg",
+
+  },
+    {
+    id: 6,
+    title: "Love",
+    description: "Our favorite times",
+    image: "https://da5vjoh1n6agfm3u.public.blob.vercel-storage.com/hand.jpg",
 
   },
 ]
 
-const GALLERY_PASSWORD = "owaislife"
+const GALLERY_PASSWORD = "maheen241007"
 
 export default function PhotoGallery() {
   const [currentIndex, setCurrentIndex] = useState(0)
